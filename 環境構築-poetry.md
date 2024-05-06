@@ -124,7 +124,30 @@ make: *** [Makefile:7: run] Error 1
 もしくは
 
 ```
-
+poetry run python3 src
+The currently activated Python version 3.8.10 is not supported by the project (^3.10).
+Trying to find and use a compatible version. 
+Using python3 (3.10.13)
+thread 'python3' panicked at /__w/pyxel/pyxel/rust/pyxel-platform/src/platform.rs:29:5:
+Failed to initialize SDL2
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/taki/.pyenv/versions/3.10.13/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/taki/.pyenv/versions/3.10.13/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/taki/new_game/src/__main__.py", line 19, in <module>
+    Main()
+  File "/home/taki/new_game/src/__main__.py", line 11, in __init__
+    self.run()
+  File "/home/taki/new_game/src/__main__.py", line 14, in run
+    Title()
+  File "/home/taki/new_game/src/game_title.py", line 9, in __init__
+    super().__init__()
+  File "/home/taki/new_game/src/game.py", line 16, in __init__
+    pyxel.init(Op.WINDOW_W, Op.WINDOW_H)  # (W, H)
+pyo3_runtime.PanicException: Failed to initialize SDL2
+make: *** [Makefile:7: run] Error 1
 ```
 
 #### 解決法
