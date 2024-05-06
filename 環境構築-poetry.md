@@ -99,3 +99,37 @@ Using python3 (3.10.14)
 ```
 poetry env use 3.10
 ```
+
+### SDL (マルチメディア再生関連のデバイスドライバ？でエラー)
+
+#### エラー
+```
+poetry run python3 src
+thread '<unnamed>' panicked at pyxel-platform/src/window.rs:22:9:
+Failed to create window
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "/home/taki/.pyenv/versions/3.10.14/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/taki/.pyenv/versions/3.10.14/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/taki/new_game/src/__main__.py", line 4, in <module>
+    Game()
+  File "/home/taki/new_game/src/game.py", line 7, in __init__
+    pyxel.init(240, 180)  # (W, H)
+pyo3_runtime.PanicException: Failed to create window
+make: *** [Makefile:7: run] Error 1
+```
+
+もしくは
+
+```
+
+```
+
+#### 解決法
+```
+sudo apt-get update
+sudo apt-get install libsdl2-dev
+export DISPLAY=:0
+```
