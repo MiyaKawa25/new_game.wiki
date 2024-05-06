@@ -84,7 +84,7 @@ $ curl -sSL https://install.python-poetry.org | python3 -
 $ poetry install
 ```
 
-## トラブルシューティング
+## トラブルシ接続できない
 ### pythonのバージョンが違うエラー
 もし、`$ make run `を実行して以下のような表示がでたら、
 ```
@@ -100,7 +100,7 @@ Using python3 (3.10.14)
 poetry env use 3.10
 ```
 
-### SDL (マルチメディア再生関連のデバイスドライバ？でエラー)
+### SDL (マルチメディア再生関連のデバイスドライバ？)に接続できない、ウィンドウを表示できない
 
 #### エラー
 ```
